@@ -1,0 +1,9 @@
+{
+  "name": "tomato-cloud-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Tomato Cloud - Pomodoro task manager",
+  "scripts": {
+    "dev": "echo 'Static HTML - use any HTTP server'",
+    "build": "echo 'No build needed for static HTML'"
+  }
+}
